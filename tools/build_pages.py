@@ -82,7 +82,7 @@ def hero(h1,lead,crumb,sub=None):
 CTA=lambda h,p:f'''<section class="cta" aria-labelledby="h-cta"><div class="container">
 <h2 id="h-cta">{h}</h2><p>{p}</p>
 <div class="hero-cta"><a class="btn btn-wa" href="https://wa.me/27636691391?text=Hi%20LaafStyl%2C%20I%27d%20like%20to%20get%20in%20touch" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="{WA}"/></svg>WhatsApp 063 669 1391</a>
-<a class="btn btn-ghost" href="mailto:laafstylfamily@gmail.com">laafstylfamily@gmail.com</a></div></div></section>'''
+<a class="btn btn-ghost" href="mailto:info@laafstyl.org">info@laafstyl.org</a></div></div></section>'''
 
 # ---------------- about ----------------
 about_main=hero('Straight out of 7357',"LaafStyl didn't start in a boardroom. It started on a street in Langebaan, with a group of friends from different families and backgrounds who shared a postcode and a drive to build something real.",'About')+'''
@@ -131,14 +131,14 @@ contact_main=hero('Get in touch',"We are based in Langebaan on the West Coast of
 <p class="prose">For general enquiries, new projects and anything that does not fit neatly into one product, use the main line.</p>
 <div class="contact-card rv" style="margin-top:26px"><dl>
 <div><dt>WhatsApp and calls</dt><dd><a href="tel:+27636691391">063 669 1391</a><small>General enquiries, new projects, collaborations</small></dd></div>
-<div><dt>Email</dt><dd><a href="mailto:laafstylfamily@gmail.com">laafstylfamily@gmail.com</a><small>Proposals, partnerships, formal correspondence. We aim to reply within 24 hours.</small></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:info@laafstyl.org">info@laafstyl.org</a><small>Proposals, partnerships, formal correspondence. We aim to reply within 24 hours.</small></dd></div>
 <div><dt>Where</dt><dd>Langebaan, Western Cape, 7357<small>Most work is done remotely over WhatsApp</small></dd></div>
 <div><dt>Hours</dt><dd>Monday to Friday, 8am to 6pm<small>English and Afrikaans spoken</small></dd></div>
 </dl>
 <div class="hero-cta"><a class="btn btn-wa" href="https://wa.me/27636691391?text=Hi%20LaafStyl%2C%20I%27d%20like%20to%20get%20in%20touch" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="{WA}"/></svg>WhatsApp LaafStyl</a></div></div>
 </div>
 <div style="display:grid;gap:14px">
-<div class="mini rv" style="--i:0"><h3>Websites (LaafWeb)</h3><p>One-page websites for small businesses, from R949 once-off plus R79 a month. Start at <a href="https://web.laafstyl.org">web.laafstyl.org</a>, or contact Brydon on <a href="tel:+27630096779" style="color:var(--ink)">063 009 6779</a>.</p></div>
+<div class="mini rv" style="--i:0"><h3>Websites (LaafWeb)</h3><p>One-page websites for small businesses, from R949 once-off plus R79 a month. Start at <a href="https://web.laafstyl.org">web.laafstyl.org</a>, or contact Brydon on <a href="tel:+27635016440" style="color:var(--ink)">063 501 6440</a>.</p></div>
 <div class="mini rv" style="--i:1"><h3>WhatsApp AI (LaafConnect)</h3><p>Questions about the WhatsApp assistant? Message the main line or register at <a href="https://register.laafstyl.org">register.laafstyl.org</a>.</p></div>
 <div class="mini rv" style="--i:2"><h3>Shuttle (LaafShuttle)</h3><p>Get a quote and book at <a href="https://shuttle.laafstyl.org">shuttle.laafstyl.org</a>. For route and operator questions call Keenan on <a href="tel:+27827286274" style="color:var(--ink)">082 728 6274</a>.</p></div>
 <div class="mini rv" style="--i:3"><h3>Podcast and events (LaafEntertain)</h3><p>Andrew on <a href="tel:+27813163711" style="color:var(--ink)">081 316 3711</a>, or Reekay on <a href="tel:+27738153845" style="color:var(--ink)">073 815 3845</a> for music and entertainment.</p></div>
@@ -147,10 +147,10 @@ contact_main=hero('Get in touch',"We are based in Langebaan on the West Coast of
 <section class="sec sec-alt" aria-labelledby="h-collab"><div class="container prose">
 <h2 id="h-collab" class="h2">Open to collaboration</h2>
 <p>We are looking for partners: companies, creatives, developers and organisations who want to build something real. If you have skills, markets or ideas that complement what we do, send us an email.</p>
-<div class="rowlinks"><a class="btn btn-ghost" href="mailto:laafstylfamily@gmail.com">Email us</a></div>
+<div class="rowlinks"><a class="btn btn-ghost" href="mailto:info@laafstyl.org">Email us</a></div>
 </div></section>
 '''
-page('contact','Contact LaafStyl: WhatsApp 063 669 1391, Langebaan','Contact LaafStyl in Langebaan, Western Cape. WhatsApp 063 669 1391 or email laafstylfamily@gmail.com for websites, WhatsApp AI, shuttle bookings and the podcast.','contact.html','ContactPage',contact_main)
+page('contact','Contact LaafStyl: WhatsApp 063 669 1391, Langebaan','Contact LaafStyl in Langebaan, Western Cape. WhatsApp 063 669 1391 or email info@laafstyl.org for websites, WhatsApp AI, shuttle bookings and the podcast.','contact.html','ContactPage',contact_main)
 
 # ---------------- legal docs ----------------
 def doc(name,cls,secclass,textclass,title,desc,path):
